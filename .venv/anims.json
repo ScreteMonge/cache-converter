@@ -60622,5 +60622,533 @@
   {
     "id": 15162,
     "name": "Jelly spawn"
+  },
+  {
+    "id": 15163,
+    "name": "Tfa human folio teleport"
+  },
+  {
+    "id": 15164,
+    "name": "Vfx tfa teleport start"
+  },
+  {
+    "id": 15165,
+    "name": "Vfx tfa teleport end"
+  },
+  {
+    "id": 15166,
+    "name": "Tfa human folio teleport end"
+  },
+  {
+    "id": 15167,
+    "name": "Vyrelord transform pt1 loop"
+  },
+  {
+    "id": 15168,
+    "name": "Pest repair quick"
+  },
+  {
+    "id": 15169,
+    "name": "Pest repair quick imcando hammer"
+  },
+  {
+    "id": 15170,
+    "name": "Slice surface goblin squat run spear"
+  },
+  {
+    "id": 15171,
+    "name": "Wotw human seppuku"
+  },
+  {
+    "id": 15172,
+    "name": "Wotw human seppuku idle"
+  },
+  {
+    "id": 15173,
+    "name": "Chest guthixian02 reveal"
+  },
+  {
+    "id": 15174,
+    "name": "Human spot jump merge"
+  },
+  {
+    "id": 15175,
+    "name": "Human jump stones merge"
+  },
+  {
+    "id": 15176,
+    "name": "Human fletching add dart feathers wasp"
+  },
+  {
+    "id": 15177,
+    "name": "Human fletching add dart feathers killer wasp"
+  },
+  {
+    "id": 15178,
+    "name": "Emote think walkmerge"
+  },
+  {
+    "id": 15179,
+    "name": "Chatshock freezeframe"
+  },
+  {
+    "id": 15180,
+    "name": "Rag2 player teleport"
+  },
+  {
+    "id": 15181,
+    "name": "Rag2 teleport spotanim"
+  },
+  {
+    "id": 15182,
+    "name": "Rag2 player appear"
+  },
+  {
+    "id": 15183,
+    "name": "Rag2 appear spotanim"
+  },
+  {
+    "id": 15184,
+    "name": "Rag2 player rubbing salt"
+  },
+  {
+    "id": 15185,
+    "name": "Rag2 skeletal beast attack magic a"
+  },
+  {
+    "id": 15186,
+    "name": "Rag2 skeletal beast attack magic b"
+  },
+  {
+    "id": 15187,
+    "name": "Rag2 skeletal beast attack melee a"
+  },
+  {
+    "id": 15188,
+    "name": "Rag2 skeletal beast attack melee b"
+  },
+  {
+    "id": 15189,
+    "name": "Rag2 skeletal beast attack melee c"
+  },
+  {
+    "id": 15190,
+    "name": "Rag2 skeletal beast attack melee d"
+  },
+  {
+    "id": 15191,
+    "name": "Rag2 skeletal beast death a"
+  },
+  {
+    "id": 15192,
+    "name": "Rag2 skeletal beast death b"
+  },
+  {
+    "id": 15193,
+    "name": "Rag2 skeletal beast death c"
+  },
+  {
+    "id": 15194,
+    "name": "Rag2 skeletal beast death d"
+  },
+  {
+    "id": 15195,
+    "name": "Rag2 skeletal beast defend a"
+  },
+  {
+    "id": 15196,
+    "name": "Rag2 skeletal beast defend b"
+  },
+  {
+    "id": 15197,
+    "name": "Rag2 skeletal beast defend c"
+  },
+  {
+    "id": 15198,
+    "name": "Rag2 skeletal beast defend d"
+  },
+  {
+    "id": 15199,
+    "name": "Rag2 skeletal beast ready a"
+  },
+  {
+    "id": 15200,
+    "name": "Rag2 skeletal beast ready c"
+  },
+  {
+    "id": 15201,
+    "name": "Rag2 skeletal beast ready d"
+  },
+  {
+    "id": 15202,
+    "name": "Rag2 skeletal beast walk a"
+  },
+  {
+    "id": 15203,
+    "name": "Rag2 skeletal beast walk b"
+  },
+  {
+    "id": 15204,
+    "name": "Rag2 skeletal beast walk c"
+  },
+  {
+    "id": 15205,
+    "name": "Rag2 skeletal beast walk d"
+  },
+  {
+    "id": 15206,
+    "name": "Rag2 skeletal beast magic attack spotanim a"
+  },
+  {
+    "id": 15207,
+    "name": "Rag2 skeletal beast magic attack spotanim b"
+  },
+  {
+    "id": 15208,
+    "name": "Rag2 skeletal beast magic attack projanim a"
+  },
+  {
+    "id": 15209,
+    "name": "Rag2 skeletal beast magic attack projanim b"
+  },
+  {
+    "id": 15210,
+    "name": "Rag2 skeletal beast magic attack impact a"
+  },
+  {
+    "id": 15211,
+    "name": "Rag2 left hand ready"
+  },
+  {
+    "id": 15212,
+    "name": "Rag2 left hand crawl"
+  },
+  {
+    "id": 15213,
+    "name": "Rag2 left hand jump down"
+  },
+  {
+    "id": 15214,
+    "name": "Rag2 left hand jump up"
+  },
+  {
+    "id": 15215,
+    "name": "Rag2 left hand proj"
+  },
+  {
+    "id": 15216,
+    "name": "Rag2 right hand ready"
+  },
+  {
+    "id": 15217,
+    "name": "Rag2 right hand crawl"
+  },
+  {
+    "id": 15218,
+    "name": "Rag2 right hand jump down"
+  },
+  {
+    "id": 15219,
+    "name": "Rag2 right hand jump up"
+  },
+  {
+    "id": 15220,
+    "name": "Rag2 right hand proj"
+  },
+  {
+    "id": 15221,
+    "name": "Rag2 tail ready"
+  },
+  {
+    "id": 15222,
+    "name": "Rag2 tail crawl"
+  },
+  {
+    "id": 15223,
+    "name": "Rag2 tail jump down"
+  },
+  {
+    "id": 15224,
+    "name": "Rag2 tail jump up"
+  },
+  {
+    "id": 15225,
+    "name": "Rag2 tail npc proj"
+  },
+  {
+    "id": 15226,
+    "name": "Rag2 skeletal beast breaking free ready"
+  },
+  {
+    "id": 15227,
+    "name": "Rag2 skeletal beast breaking free"
+  },
+  {
+    "id": 15228,
+    "name": "Rand eyesplosion attack"
+  },
+  {
+    "id": 15229,
+    "name": "Rand eyesplosion magic attack"
+  },
+  {
+    "id": 15230,
+    "name": "Rand eyesplosion ready"
+  },
+  {
+    "id": 15231,
+    "name": "Rand eyesplosion walk"
+  },
+  {
+    "id": 15232,
+    "name": "Rand eyesplosion defend"
+  },
+  {
+    "id": 15233,
+    "name": "Rand eyesplosion death"
+  },
+  {
+    "id": 15234,
+    "name": "Rand eyesplosion walk left"
+  },
+  {
+    "id": 15235,
+    "name": "Rand eyesplosion walk right"
+  },
+  {
+    "id": 15236,
+    "name": "Banshee update attack"
+  },
+  {
+    "id": 15237,
+    "name": "Banshee update death"
+  },
+  {
+    "id": 15238,
+    "name": "Banshee update defend"
+  },
+  {
+    "id": 15239,
+    "name": "Banshee update ready"
+  },
+  {
+    "id": 15240,
+    "name": "Banshee update walk"
+  },
+  {
+    "id": 15241,
+    "name": "Smki banshee boss death"
+  },
+  {
+    "id": 15242,
+    "name": "Smki banshee boss special"
+  },
+  {
+    "id": 15243,
+    "name": "Giant crawling hand update attack"
+  },
+  {
+    "id": 15244,
+    "name": "Giant crawling hand update death"
+  },
+  {
+    "id": 15245,
+    "name": "Giant crawling hand update defend"
+  },
+  {
+    "id": 15246,
+    "name": "Giant crawling hand update ready"
+  },
+  {
+    "id": 15247,
+    "name": "Giant crawling hand update walk"
+  },
+  {
+    "id": 15248,
+    "name": "Rand eyesplosion ready no lick"
+  },
+  {
+    "id": 15249,
+    "name": "Rag3 rift appear"
+  },
+  {
+    "id": 15250,
+    "name": "Rag3 rift idle"
+  },
+  {
+    "id": 15251,
+    "name": "Rag3 rift disappear"
+  },
+  {
+    "id": 15252,
+    "name": "Human sitting transition standing priority"
+  },
+  {
+    "id": 15253,
+    "name": "Human sitting transition standing initial delay"
+  },
+  {
+    "id": 15254,
+    "name": "Human sitting transition standing initial delay priority"
+  },
+  {
+    "id": 15255,
+    "name": "Human smallnet nonet"
+  },
+  {
+    "id": 15256,
+    "name": "Graveyard jump charge"
+  },
+  {
+    "id": 15257,
+    "name": "Graveyard long jump"
+  },
+  {
+    "id": 15258,
+    "name": "Human drowning looped"
+  },
+  {
+    "id": 15259,
+    "name": "Por human land"
+  },
+  {
+    "id": 15260,
+    "name": "Por human land 120"
+  },
+  {
+    "id": 15261,
+    "name": "Por human land 150"
+  },
+  {
+    "id": 15262,
+    "name": "Por jump to sidewall"
+  },
+  {
+    "id": 15263,
+    "name": "Human yama shortjump02"
+  },
+  {
+    "id": 15264,
+    "name": "Skeleton update ranged ready"
+  },
+  {
+    "id": 15265,
+    "name": "Skeleton update ranged attack"
+  },
+  {
+    "id": 15266,
+    "name": "Skeleton update ranged defend"
+  },
+  {
+    "id": 15267,
+    "name": "Skeleton update ranged death"
+  },
+  {
+    "id": 15268,
+    "name": "Skeleton update attack axe throw"
+  },
+  {
+    "id": 15269,
+    "name": "Npc raeun idle"
+  },
+  {
+    "id": 15270,
+    "name": "Npc raeun walk"
+  },
+  {
+    "id": 15271,
+    "name": "Npc raeun attack"
+  },
+  {
+    "id": 15272,
+    "name": "Npc raeun attack merge"
+  },
+  {
+    "id": 15273,
+    "name": "Npc raeun special attack melee"
+  },
+  {
+    "id": 15274,
+    "name": "Npc raeun special attack magic"
+  },
+  {
+    "id": 15275,
+    "name": "Vfx raeun special attack magic"
+  },
+  {
+    "id": 15276,
+    "name": "Vfx raeun chain rift 01"
+  },
+  {
+    "id": 15277,
+    "name": "Npc raeun special attack soul chain"
+  },
+  {
+    "id": 15278,
+    "name": "Npc raeun spawn"
+  },
+  {
+    "id": 15279,
+    "name": "Vfx raeun spawn"
+  },
+  {
+    "id": 15280,
+    "name": "Npc raeun death"
+  },
+  {
+    "id": 15281,
+    "name": "Vfx raeun death wind"
+  },
+  {
+    "id": 15282,
+    "name": "Vfx raeun soul prison death 01"
+  },
+  {
+    "id": 15283,
+    "name": "Npc raeun despawn"
+  },
+  {
+    "id": 15284,
+    "name": "Vfx raeun chain attack hitanim 01"
+  },
+  {
+    "id": 15285,
+    "name": "Vfx raeun chain attack hitanim player"
+  },
+  {
+    "id": 15286,
+    "name": "Vfx raeun soul prison spawn 01"
+  },
+  {
+    "id": 15287,
+    "name": "Vfx raeun soul prison chain despawn 01"
+  },
+  {
+    "id": 15288,
+    "name": "Vfx raeun soul prison chain respawn 01"
+  },
+  {
+    "id": 15289,
+    "name": "Vfx raeun soul prison despawn 01"
+  },
+  {
+    "id": 15290,
+    "name": "Vfx raeun soul prison chain idle 01"
+  },
+  {
+    "id": 15291,
+    "name": "Npc rauen chain test"
+  },
+  {
+    "id": 15292,
+    "name": "Npc raeun defend"
+  },
+  {
+    "id": 15293,
+    "name": "Npc raeun teleport"
+  },
+  {
+    "id": 15294,
+    "name": "Npc rauen robe test"
   }
 ]

@@ -50934,5 +50934,3317 @@
   {
     "id": 12854,
     "name": "wotw down stairs creak 02"
+  },
+  {
+    "id": 12855,
+    "name": "swarm buzz"
+  },
+  {
+    "id": 12856,
+    "name": "swarm buzz 2"
+  },
+  {
+    "id": 12857,
+    "name": "baw bee box destroy 01"
+  },
+  {
+    "id": 12858,
+    "name": "baw bee box shake 01"
+  },
+  {
+    "id": 12859,
+    "name": "baw killer wasp buzz 01"
+  },
+  {
+    "id": 12860,
+    "name": "baw killer wasp buzz 02"
+  },
+  {
+    "id": 12861,
+    "name": "baw killer wasp buzz appear 01"
+  },
+  {
+    "id": 12862,
+    "name": "snailquest build shelter 01"
+  },
+  {
+    "id": 12863,
+    "name": "skeleton hand death"
+  },
+  {
+    "id": 12864,
+    "name": "rag quest 3 wizards tower basement rumble 01"
+  },
+  {
+    "id": 12865,
+    "name": "rand frzn torch plinth bgsound"
+  },
+  {
+    "id": 12866,
+    "name": "rand furnace loop"
+  },
+  {
+    "id": 12867,
+    "name": "rand oclt fountain loop"
+  },
+  {
+    "id": 12868,
+    "name": "rand warped lava bgsound"
+  },
+  {
+    "id": 12869,
+    "name": "rand wrpd blink portal"
+  },
+  {
+    "id": 12870,
+    "name": "rand wrpd pop hiss1"
+  },
+  {
+    "id": 12871,
+    "name": "rand wrpd pop hiss2"
+  },
+  {
+    "id": 12872,
+    "name": "rand wrpd pop hiss3"
+  },
+  {
+    "id": 12873,
+    "name": "rand wrpd portal loop"
+  },
+  {
+    "id": 12874,
+    "name": "rand wrpd wall float shot1"
+  },
+  {
+    "id": 12875,
+    "name": "rand wrpd wall float shot2"
+  },
+  {
+    "id": 12876,
+    "name": "rand wrpd wall float shot3"
+  },
+  {
+    "id": 12877,
+    "name": "rand wrpd wall floatbg1"
+  },
+  {
+    "id": 12878,
+    "name": "rand wrpd wall hiss1"
+  },
+  {
+    "id": 12879,
+    "name": "rand wrpd wall hiss2"
+  },
+  {
+    "id": 12880,
+    "name": "rand wrpd wall hiss3"
+  },
+  {
+    "id": 12881,
+    "name": "rand wrpd wall loop"
+  },
+  {
+    "id": 12882,
+    "name": "rand wrpd wall rumble"
+  },
+  {
+    "id": 12883,
+    "name": "rand wrpd wall rumble2"
+  },
+  {
+    "id": 12884,
+    "name": "rand ancient mage death"
+  },
+  {
+    "id": 12885,
+    "name": "rand ancient mage defend"
+  },
+  {
+    "id": 12886,
+    "name": "rand ancient mage defend1"
+  },
+  {
+    "id": 12887,
+    "name": "rand ancient mage impact spotanim ice"
+  },
+  {
+    "id": 12888,
+    "name": "rand ancient mage shoot off spotanim"
+  },
+  {
+    "id": 12889,
+    "name": "rand armoured zombie axe hit"
+  },
+  {
+    "id": 12890,
+    "name": "rand armoured zombie death"
+  },
+  {
+    "id": 12891,
+    "name": "rand armoured zombie despawn"
+  },
+  {
+    "id": 12892,
+    "name": "rand armoured zombie hit body"
+  },
+  {
+    "id": 12893,
+    "name": "rand armoured zombie hit moan"
+  },
+  {
+    "id": 12894,
+    "name": "rand armoured zombie hit moan 2"
+  },
+  {
+    "id": 12895,
+    "name": "rand armoured zombie hit moan 3"
+  },
+  {
+    "id": 12896,
+    "name": "rand armoured zombie hit moan 4"
+  },
+  {
+    "id": 12897,
+    "name": "rand armoured zombie hit moan 5"
+  },
+  {
+    "id": 12898,
+    "name": "rand armoured zombie moan"
+  },
+  {
+    "id": 12899,
+    "name": "rand armoured zombie projanim"
+  },
+  {
+    "id": 12900,
+    "name": "rand armoured zombie projanim impact"
+  },
+  {
+    "id": 12901,
+    "name": "rand armoured zombie scream attack"
+  },
+  {
+    "id": 12902,
+    "name": "rand armoured zombie spawn"
+  },
+  {
+    "id": 12903,
+    "name": "rand armoured zombie spawn armdown"
+  },
+  {
+    "id": 12904,
+    "name": "rand armoured zombie spawn armdown first"
+  },
+  {
+    "id": 12905,
+    "name": "rand armoured zombie spawn first"
+  },
+  {
+    "id": 12906,
+    "name": "rand armoured zombie spawn punch"
+  },
+  {
+    "id": 12907,
+    "name": "rand armoured zombie spotanim impact"
+  },
+  {
+    "id": 12908,
+    "name": "rand armoured zombie spotanim spark"
+  },
+  {
+    "id": 12909,
+    "name": "rand armoured zombie spotanim spark 2"
+  },
+  {
+    "id": 12910,
+    "name": "rand armoured zombie spotanim spark 3"
+  },
+  {
+    "id": 12911,
+    "name": "rand armoured zombie spotanim spark 4"
+  },
+  {
+    "id": 12912,
+    "name": "rand armoured zombie spotanim spark 5"
+  },
+  {
+    "id": 12913,
+    "name": "rand armoured zombie spotanim spark 6"
+  },
+  {
+    "id": 12914,
+    "name": "rand armoured zombie wail"
+  },
+  {
+    "id": 12915,
+    "name": "rand behemoth boulder magic impact"
+  },
+  {
+    "id": 12916,
+    "name": "rand behemoth boulder ranged impact 1"
+  },
+  {
+    "id": 12917,
+    "name": "rand behemoth boulder ranged impact 2"
+  },
+  {
+    "id": 12918,
+    "name": "rand behemoth boulder ranged impact 3"
+  },
+  {
+    "id": 12919,
+    "name": "rand behemoth boulder ranged impact 4"
+  },
+  {
+    "id": 12920,
+    "name": "rand boulderbeast attack magic clawsmash"
+  },
+  {
+    "id": 12921,
+    "name": "rand boulderbeast attack magic vox"
+  },
+  {
+    "id": 12922,
+    "name": "rand boulderbeast attack melee stomp"
+  },
+  {
+    "id": 12923,
+    "name": "rand boulderbeast attack melee vox"
+  },
+  {
+    "id": 12924,
+    "name": "rand boulderbeast attack ranged clawstouch"
+  },
+  {
+    "id": 12925,
+    "name": "rand boulderbeast attack ranged vox"
+  },
+  {
+    "id": 12926,
+    "name": "rand boulderbeast attack rockfall smash1"
+  },
+  {
+    "id": 12927,
+    "name": "rand boulderbeast attack rockfall smash2"
+  },
+  {
+    "id": 12928,
+    "name": "rand boulderbeast attack rockfall smash3"
+  },
+  {
+    "id": 12929,
+    "name": "rand boulderbeast attack rockfall swipe1"
+  },
+  {
+    "id": 12930,
+    "name": "rand boulderbeast attack rockfall swipe2"
+  },
+  {
+    "id": 12931,
+    "name": "rand boulderbeast attack rockfall swipe3"
+  },
+  {
+    "id": 12932,
+    "name": "rand boulderbeast attack special vox"
+  },
+  {
+    "id": 12933,
+    "name": "rand boulderbeast breath1"
+  },
+  {
+    "id": 12934,
+    "name": "rand boulderbeast breath2"
+  },
+  {
+    "id": 12935,
+    "name": "rand boulderbeast breath3"
+  },
+  {
+    "id": 12936,
+    "name": "rand boulderbeast breath4"
+  },
+  {
+    "id": 12937,
+    "name": "rand boulderbeast death vox"
+  },
+  {
+    "id": 12938,
+    "name": "rand boulderbeast defend vox"
+  },
+  {
+    "id": 12939,
+    "name": "rand boulderbeast ready random vox"
+  },
+  {
+    "id": 12940,
+    "name": "rand boulderbeast ready random vox2"
+  },
+  {
+    "id": 12941,
+    "name": "rand boulderbeast rockfall impact"
+  },
+  {
+    "id": 12942,
+    "name": "rand boulderbeast defend"
+  },
+  {
+    "id": 12943,
+    "name": "rand boulderbeast vox1"
+  },
+  {
+    "id": 12944,
+    "name": "rand boulderbeast vox2"
+  },
+  {
+    "id": 12945,
+    "name": "rand boulderbeast vox magic"
+  },
+  {
+    "id": 12946,
+    "name": "rand bovimastyx attack 1"
+  },
+  {
+    "id": 12947,
+    "name": "rand bovimastyx attack 2"
+  },
+  {
+    "id": 12948,
+    "name": "rand bovimastyx attack 3"
+  },
+  {
+    "id": 12949,
+    "name": "rand bovimastyx attack 4"
+  },
+  {
+    "id": 12950,
+    "name": "rand bovimastyx death"
+  },
+  {
+    "id": 12951,
+    "name": "rand bovimastyx hit"
+  },
+  {
+    "id": 12952,
+    "name": "rand coldstare cold flash"
+  },
+  {
+    "id": 12953,
+    "name": "rand coldstare cold flash impact"
+  },
+  {
+    "id": 12954,
+    "name": "rand coldstare death"
+  },
+  {
+    "id": 12955,
+    "name": "rand coldstare death splat"
+  },
+  {
+    "id": 12956,
+    "name": "rand coldstare hit"
+  },
+  {
+    "id": 12957,
+    "name": "rand coldstare range fire"
+  },
+  {
+    "id": 12958,
+    "name": "rand coldstare range impact"
+  },
+  {
+    "id": 12959,
+    "name": "rand coldstare range prefire"
+  },
+  {
+    "id": 12960,
+    "name": "rand coldstare ready1"
+  },
+  {
+    "id": 12961,
+    "name": "rand coldstare ready2"
+  },
+  {
+    "id": 12962,
+    "name": "rand coldstare ready3"
+  },
+  {
+    "id": 12963,
+    "name": "rand nested seeker forcefield1"
+  },
+  {
+    "id": 12964,
+    "name": "rand nested seeker forcefield2"
+  },
+  {
+    "id": 12965,
+    "name": "rand nested seeker forcefield3"
+  },
+  {
+    "id": 12966,
+    "name": "rand nested seeker sear"
+  },
+  {
+    "id": 12967,
+    "name": "rand abnd demon ground strike"
+  },
+  {
+    "id": 12968,
+    "name": "rand abnd demon hammer swipe1"
+  },
+  {
+    "id": 12969,
+    "name": "rand abnd demon hammer swipe2"
+  },
+  {
+    "id": 12970,
+    "name": "rand abnd demon hammer swipe3"
+  },
+  {
+    "id": 12971,
+    "name": "rand abnd demon hammer together"
+  },
+  {
+    "id": 12972,
+    "name": "rand demon death"
+  },
+  {
+    "id": 12973,
+    "name": "rand demon defend"
+  },
+  {
+    "id": 12974,
+    "name": "rand demon ground pound portal spotanim"
+  },
+  {
+    "id": 12975,
+    "name": "rand demon ground slam hammer1"
+  },
+  {
+    "id": 12976,
+    "name": "rand demon ground slam hammer2"
+  },
+  {
+    "id": 12977,
+    "name": "rand demon hands slam1"
+  },
+  {
+    "id": 12978,
+    "name": "rand demon hands slam2"
+  },
+  {
+    "id": 12979,
+    "name": "rand demon melee swipe1"
+  },
+  {
+    "id": 12980,
+    "name": "rand demon melee swipe2"
+  },
+  {
+    "id": 12981,
+    "name": "rand demon melee swipe3"
+  },
+  {
+    "id": 12982,
+    "name": "rand demon ready breath1"
+  },
+  {
+    "id": 12983,
+    "name": "rand demon ready breath2"
+  },
+  {
+    "id": 12984,
+    "name": "rand demon ready breath3"
+  },
+  {
+    "id": 12985,
+    "name": "rand demon vox1"
+  },
+  {
+    "id": 12986,
+    "name": "rand demon vox2"
+  },
+  {
+    "id": 12987,
+    "name": "rand demon vox3"
+  },
+  {
+    "id": 12988,
+    "name": "rand demon whilwind attack swipe"
+  },
+  {
+    "id": 12989,
+    "name": "rand demon whirlwind attack vox"
+  },
+  {
+    "id": 12990,
+    "name": "rand frostshatter magic impact1"
+  },
+  {
+    "id": 12991,
+    "name": "rand frostshatter magic impact2"
+  },
+  {
+    "id": 12992,
+    "name": "rand frostshatter magic impact3"
+  },
+  {
+    "id": 12993,
+    "name": "rand frostshatter shatter attack spotanim blue streaks"
+  },
+  {
+    "id": 12994,
+    "name": "rand frostshatter shatter attack spotanim wind"
+  },
+  {
+    "id": 12995,
+    "name": "rand frostshatter shatter attack vox"
+  },
+  {
+    "id": 12996,
+    "name": "rand frostshatter shatter impact"
+  },
+  {
+    "id": 12997,
+    "name": "rand frostshatter shatter impact ice"
+  },
+  {
+    "id": 12998,
+    "name": "rand frostshatter shatter impact trappedice"
+  },
+  {
+    "id": 12999,
+    "name": "rand frostshatter special attack spotanim wind"
+  },
+  {
+    "id": 13000,
+    "name": "rand frostshatter specialatt vox"
+  },
+  {
+    "id": 13001,
+    "name": "rand frostshatter specialatt wings"
+  },
+  {
+    "id": 13002,
+    "name": "rand furn demon cast impact1"
+  },
+  {
+    "id": 13003,
+    "name": "rand furn demon cast impact2"
+  },
+  {
+    "id": 13004,
+    "name": "rand furn demon cast impact3"
+  },
+  {
+    "id": 13005,
+    "name": "rand furn demon dn to size cast"
+  },
+  {
+    "id": 13006,
+    "name": "rand furn demon flame cast"
+  },
+  {
+    "id": 13007,
+    "name": "rand furn demon miasma cast"
+  },
+  {
+    "id": 13008,
+    "name": "rand furn demon prayer damage cast"
+  },
+  {
+    "id": 13009,
+    "name": "rand furn drop land1"
+  },
+  {
+    "id": 13010,
+    "name": "rand furn drop land2"
+  },
+  {
+    "id": 13011,
+    "name": "rand furn drop land3"
+  },
+  {
+    "id": 13012,
+    "name": "rand oclt demon attack melee"
+  },
+  {
+    "id": 13013,
+    "name": "rand oclt demon death grip"
+  },
+  {
+    "id": 13014,
+    "name": "rand oclt demon death grip first"
+  },
+  {
+    "id": 13015,
+    "name": "rand oclt demon death grip growl"
+  },
+  {
+    "id": 13016,
+    "name": "rand oclt demon death grip last"
+  },
+  {
+    "id": 13017,
+    "name": "rand oclt demon death growl"
+  },
+  {
+    "id": 13018,
+    "name": "rand oclt demon denial growl"
+  },
+  {
+    "id": 13019,
+    "name": "rand oclt demon eruption growl"
+  },
+  {
+    "id": 13020,
+    "name": "rand oclt demon eruption spotanim"
+  },
+  {
+    "id": 13021,
+    "name": "rand oclt demon eruption thunder"
+  },
+  {
+    "id": 13022,
+    "name": "rand oclt demon fall"
+  },
+  {
+    "id": 13023,
+    "name": "rand oclt demon flap"
+  },
+  {
+    "id": 13024,
+    "name": "rand oclt demon flap denial"
+  },
+  {
+    "id": 13025,
+    "name": "rand oclt demon flap denial up"
+  },
+  {
+    "id": 13026,
+    "name": "rand oclt demon flap up"
+  },
+  {
+    "id": 13027,
+    "name": "rand oclt demon flap up2"
+  },
+  {
+    "id": 13028,
+    "name": "rand oclt demon footstep"
+  },
+  {
+    "id": 13029,
+    "name": "rand oclt demon forcefield break"
+  },
+  {
+    "id": 13030,
+    "name": "rand oclt demon forcefield loop"
+  },
+  {
+    "id": 13031,
+    "name": "rand oclt demon forcefield loop2"
+  },
+  {
+    "id": 13032,
+    "name": "rand oclt demon forcefield roar"
+  },
+  {
+    "id": 13033,
+    "name": "rand oclt demon forcefield spark 1"
+  },
+  {
+    "id": 13034,
+    "name": "rand oclt demon forcefield spark 2"
+  },
+  {
+    "id": 13035,
+    "name": "rand oclt demon forcefield spark 3"
+  },
+  {
+    "id": 13036,
+    "name": "rand oclt demon forcefield spark 4"
+  },
+  {
+    "id": 13037,
+    "name": "rand oclt demon forcefield spark 5"
+  },
+  {
+    "id": 13038,
+    "name": "rand oclt demon forcefield spark 6"
+  },
+  {
+    "id": 13039,
+    "name": "rand oclt demon hiss"
+  },
+  {
+    "id": 13040,
+    "name": "rand oclt demon hit"
+  },
+  {
+    "id": 13041,
+    "name": "rand oclt demon land"
+  },
+  {
+    "id": 13042,
+    "name": "rand oclt demon land crack"
+  },
+  {
+    "id": 13043,
+    "name": "rand oclt demon mage projanim"
+  },
+  {
+    "id": 13044,
+    "name": "rand wrpd demon crush attack1"
+  },
+  {
+    "id": 13045,
+    "name": "rand wrpd demon crush attack2"
+  },
+  {
+    "id": 13046,
+    "name": "rand wrpd demon crush attack3"
+  },
+  {
+    "id": 13047,
+    "name": "rand wrpd demon death"
+  },
+  {
+    "id": 13048,
+    "name": "rand wrpd demon death1"
+  },
+  {
+    "id": 13049,
+    "name": "rand wrpd demon defend1"
+  },
+  {
+    "id": 13050,
+    "name": "rand wrpd demon defend2"
+  },
+  {
+    "id": 13051,
+    "name": "rand wrpd demon defend3"
+  },
+  {
+    "id": 13052,
+    "name": "rand wrpd demon defend4"
+  },
+  {
+    "id": 13053,
+    "name": "rand wrpd demon flap1"
+  },
+  {
+    "id": 13054,
+    "name": "rand wrpd demon flap1 long"
+  },
+  {
+    "id": 13055,
+    "name": "rand wrpd demon flap2"
+  },
+  {
+    "id": 13056,
+    "name": "rand wrpd demon flap2 long"
+  },
+  {
+    "id": 13057,
+    "name": "rand wrpd demon flap3"
+  },
+  {
+    "id": 13058,
+    "name": "rand wrpd demon flap takeoff1"
+  },
+  {
+    "id": 13059,
+    "name": "rand wrpd demon fly land"
+  },
+  {
+    "id": 13060,
+    "name": "rand wrpd demon magic attack1"
+  },
+  {
+    "id": 13061,
+    "name": "rand wrpd demon magic attack2"
+  },
+  {
+    "id": 13062,
+    "name": "rand wrpd demon magic attack3"
+  },
+  {
+    "id": 13063,
+    "name": "rand wrpd demon magic impact1"
+  },
+  {
+    "id": 13064,
+    "name": "rand wrpd demon ranged attack1"
+  },
+  {
+    "id": 13065,
+    "name": "rand wrpd demon ranged attack2"
+  },
+  {
+    "id": 13066,
+    "name": "rand wrpd demon ranged attack3"
+  },
+  {
+    "id": 13067,
+    "name": "rand wrpd demon ranged impact1"
+  },
+  {
+    "id": 13068,
+    "name": "rand wrpd demon slam"
+  },
+  {
+    "id": 13069,
+    "name": "rand wrpd demon slash attack1"
+  },
+  {
+    "id": 13070,
+    "name": "rand wrpd demon slash attack2"
+  },
+  {
+    "id": 13071,
+    "name": "rand wrpd demon slash attack3"
+  },
+  {
+    "id": 13072,
+    "name": "rand wrpd demon stab attack1"
+  },
+  {
+    "id": 13073,
+    "name": "rand wrpd demon stab attack2"
+  },
+  {
+    "id": 13074,
+    "name": "rand wrpd demon stab attack3"
+  },
+  {
+    "id": 13075,
+    "name": "rand wrpd demon step1"
+  },
+  {
+    "id": 13076,
+    "name": "rand wrpd demon step2"
+  },
+  {
+    "id": 13077,
+    "name": "rand wrpd demon step3"
+  },
+  {
+    "id": 13078,
+    "name": "rand wrpd demon step4"
+  },
+  {
+    "id": 13079,
+    "name": "rand wrpd demon stomp land"
+  },
+  {
+    "id": 13080,
+    "name": "rand wrpd demon stomp tkoff"
+  },
+  {
+    "id": 13081,
+    "name": "occult eyesplosion attack pop"
+  },
+  {
+    "id": 13082,
+    "name": "occult eyesplosion attack pound"
+  },
+  {
+    "id": 13083,
+    "name": "occult eyesplosion attack putback"
+  },
+  {
+    "id": 13084,
+    "name": "occult eyesplosion attack shake"
+  },
+  {
+    "id": 13085,
+    "name": "occult eyesplosion death all"
+  },
+  {
+    "id": 13086,
+    "name": "occult eyesplosion death first"
+  },
+  {
+    "id": 13087,
+    "name": "occult eyesplosion death scream"
+  },
+  {
+    "id": 13088,
+    "name": "occult eyesplosion death shake"
+  },
+  {
+    "id": 13089,
+    "name": "occult eyesplosion drop"
+  },
+  {
+    "id": 13090,
+    "name": "occult eyesplosion explode"
+  },
+  {
+    "id": 13091,
+    "name": "occult eyesplosion hit"
+  },
+  {
+    "id": 13092,
+    "name": "occult eyesplosion magic attack"
+  },
+  {
+    "id": 13093,
+    "name": "occult eyesplosion ready blink"
+  },
+  {
+    "id": 13094,
+    "name": "occult eyesplosion ready wipe"
+  },
+  {
+    "id": 13095,
+    "name": "occult eyesplosion spine birth"
+  },
+  {
+    "id": 13096,
+    "name": "occult eyesplosion spine hit"
+  },
+  {
+    "id": 13097,
+    "name": "occult eyesplosion spine scream"
+  },
+  {
+    "id": 13098,
+    "name": "occult eyesplosion squid attack"
+  },
+  {
+    "id": 13099,
+    "name": "occult eyesplosion squid attack2"
+  },
+  {
+    "id": 13100,
+    "name": "occult eyesplosion squid attack 2"
+  },
+  {
+    "id": 13101,
+    "name": "occult eyesplosion squid attack 3"
+  },
+  {
+    "id": 13102,
+    "name": "occult eyesplosion squid attack 4"
+  },
+  {
+    "id": 13103,
+    "name": "occult eyesplosion squid attack 5"
+  },
+  {
+    "id": 13104,
+    "name": "occult eyesplosion squid attack 6"
+  },
+  {
+    "id": 13105,
+    "name": "occult eyesplosion squid attack close"
+  },
+  {
+    "id": 13106,
+    "name": "occult eyesplosion squid death"
+  },
+  {
+    "id": 13107,
+    "name": "occult eyesplosion squid hit"
+  },
+  {
+    "id": 13108,
+    "name": "occult eyesplosion squid impact"
+  },
+  {
+    "id": 13109,
+    "name": "rand boss fall 1"
+  },
+  {
+    "id": 13110,
+    "name": "rand boss fall 2"
+  },
+  {
+    "id": 13111,
+    "name": "rand boss fall 3"
+  },
+  {
+    "id": 13112,
+    "name": "rand boss fall 4"
+  },
+  {
+    "id": 13113,
+    "name": "rand boss fall 5"
+  },
+  {
+    "id": 13114,
+    "name": "rand ghost atmospheric 1"
+  },
+  {
+    "id": 13115,
+    "name": "rand ghost atmospheric 2"
+  },
+  {
+    "id": 13116,
+    "name": "rand guardian sphere bgsound"
+  },
+  {
+    "id": 13117,
+    "name": "rand guardian sphere engulf spotanim"
+  },
+  {
+    "id": 13118,
+    "name": "rand boss guard attack impact 1"
+  },
+  {
+    "id": 13119,
+    "name": "rand boss guard attack impact 2"
+  },
+  {
+    "id": 13120,
+    "name": "rand boss guard attack impact 3"
+  },
+  {
+    "id": 13121,
+    "name": "rand boss guard attack impact 4"
+  },
+  {
+    "id": 13122,
+    "name": "rand boss guard attack swipe 1"
+  },
+  {
+    "id": 13123,
+    "name": "rand boss guard attack swipe 2"
+  },
+  {
+    "id": 13124,
+    "name": "rand boss guard attack swipe 3"
+  },
+  {
+    "id": 13125,
+    "name": "rand boss guard attack vox 1"
+  },
+  {
+    "id": 13126,
+    "name": "rand boss guard attack vox 2"
+  },
+  {
+    "id": 13127,
+    "name": "rand boss guard attack vox 3"
+  },
+  {
+    "id": 13128,
+    "name": "rand guard awake"
+  },
+  {
+    "id": 13129,
+    "name": "rand guard snore in"
+  },
+  {
+    "id": 13130,
+    "name": "rand guard snore out"
+  },
+  {
+    "id": 13131,
+    "name": "rand guard snore out2"
+  },
+  {
+    "id": 13132,
+    "name": "rand guard snore out3"
+  },
+  {
+    "id": 13133,
+    "name": "rand guard snore out4"
+  },
+  {
+    "id": 13134,
+    "name": "rand heavy guard death"
+  },
+  {
+    "id": 13135,
+    "name": "rand heavy guard hit"
+  },
+  {
+    "id": 13136,
+    "name": "rand warped gulega melee spot 1"
+  },
+  {
+    "id": 13137,
+    "name": "rand warped gulega ranged impact 1"
+  },
+  {
+    "id": 13138,
+    "name": "rand warped gulega ranged impact 2"
+  },
+  {
+    "id": 13139,
+    "name": "rand warped gulega ranged impact 3"
+  },
+  {
+    "id": 13140,
+    "name": "rand warped gulega ranged impact 4"
+  },
+  {
+    "id": 13141,
+    "name": "rand warped gulega spell 1"
+  },
+  {
+    "id": 13142,
+    "name": "rand warped gulega spell impact 1"
+  },
+  {
+    "id": 13143,
+    "name": "rand warped gulega spell impact 2"
+  },
+  {
+    "id": 13144,
+    "name": "rand warped gulega spell impact 3"
+  },
+  {
+    "id": 13145,
+    "name": "rand warped gulega spell impact 4"
+  },
+  {
+    "id": 13146,
+    "name": "rand behemoth ranged impact"
+  },
+  {
+    "id": 13147,
+    "name": "rand icefiend death vox"
+  },
+  {
+    "id": 13148,
+    "name": "rand icefiend defend vox"
+  },
+  {
+    "id": 13149,
+    "name": "rand icefiend icikle impact1"
+  },
+  {
+    "id": 13150,
+    "name": "rand icefiend icikle impact2"
+  },
+  {
+    "id": 13151,
+    "name": "rand icefiend icikle impact3"
+  },
+  {
+    "id": 13152,
+    "name": "rand icefiend icikle impact4"
+  },
+  {
+    "id": 13153,
+    "name": "rand icefiend icikle impact swish1"
+  },
+  {
+    "id": 13154,
+    "name": "rand icefiend icikle impact swish2"
+  },
+  {
+    "id": 13155,
+    "name": "rand icefiend icikle impact swish3"
+  },
+  {
+    "id": 13156,
+    "name": "rand icefiend icikle impact swish4"
+  },
+  {
+    "id": 13157,
+    "name": "rand icefiend icikle impact swishcomp1"
+  },
+  {
+    "id": 13158,
+    "name": "rand icefiend icikle impact swishcomp2"
+  },
+  {
+    "id": 13159,
+    "name": "rand icefiend icikle impact swishcomp3"
+  },
+  {
+    "id": 13160,
+    "name": "rand icefiend icikle impact swishcomp4"
+  },
+  {
+    "id": 13161,
+    "name": "rand icefiend magic attack hitground"
+  },
+  {
+    "id": 13162,
+    "name": "rand icefiend magic attack ice"
+  },
+  {
+    "id": 13163,
+    "name": "rand icefiend magic attack vox"
+  },
+  {
+    "id": 13164,
+    "name": "rand icefiend magic spotanim swoosh"
+  },
+  {
+    "id": 13165,
+    "name": "rand icefiend ranged attack arm1"
+  },
+  {
+    "id": 13166,
+    "name": "rand icefiend ranged attack arm2"
+  },
+  {
+    "id": 13167,
+    "name": "rand icefiend ranged attack shine"
+  },
+  {
+    "id": 13168,
+    "name": "rand icefiend ranged attack shine2"
+  },
+  {
+    "id": 13169,
+    "name": "rand icefiend ranged attack vox"
+  },
+  {
+    "id": 13170,
+    "name": "rand icefiend ranged impact ice"
+  },
+  {
+    "id": 13171,
+    "name": "rand icefiend ready vox"
+  },
+  {
+    "id": 13172,
+    "name": "rand icefiend special attack hit"
+  },
+  {
+    "id": 13173,
+    "name": "rand icefiend special attack ice"
+  },
+  {
+    "id": 13174,
+    "name": "rand icefiend special attack icemelt"
+  },
+  {
+    "id": 13175,
+    "name": "rand icefiend special attack scream"
+  },
+  {
+    "id": 13176,
+    "name": "rand icefiend special attack shimmer1"
+  },
+  {
+    "id": 13177,
+    "name": "rand icefiend special attack shimmer2"
+  },
+  {
+    "id": 13178,
+    "name": "rand book close 1"
+  },
+  {
+    "id": 13179,
+    "name": "rand book open 1"
+  },
+  {
+    "id": 13180,
+    "name": "rand book open 2"
+  },
+  {
+    "id": 13181,
+    "name": "rand librarimancer book barrage impact"
+  },
+  {
+    "id": 13182,
+    "name": "rand librarimancer book death pages"
+  },
+  {
+    "id": 13183,
+    "name": "rand librarimancer death part 1"
+  },
+  {
+    "id": 13184,
+    "name": "rand librarimancer death part 2"
+  },
+  {
+    "id": 13185,
+    "name": "rand librarimancer melee attack 1"
+  },
+  {
+    "id": 13186,
+    "name": "rand librarimancer melee attack 2"
+  },
+  {
+    "id": 13187,
+    "name": "rand librarimancer melee attack 3"
+  },
+  {
+    "id": 13188,
+    "name": "rand librarimancer pages impact"
+  },
+  {
+    "id": 13189,
+    "name": "rand librarimancer pages impact2"
+  },
+  {
+    "id": 13190,
+    "name": "rand librarimancer pages impact3"
+  },
+  {
+    "id": 13191,
+    "name": "rand librarimancer pages impact4"
+  },
+  {
+    "id": 13192,
+    "name": "rand librarimancer pages impact5"
+  },
+  {
+    "id": 13193,
+    "name": "rand librarimancer ranged attack"
+  },
+  {
+    "id": 13194,
+    "name": "rand page turn 1"
+  },
+  {
+    "id": 13195,
+    "name": "rand page turn 2"
+  },
+  {
+    "id": 13196,
+    "name": "rand page turn 3"
+  },
+  {
+    "id": 13197,
+    "name": "rand female hit"
+  },
+  {
+    "id": 13198,
+    "name": "rand generic fire spell"
+  },
+  {
+    "id": 13199,
+    "name": "rand human hit"
+  },
+  {
+    "id": 13200,
+    "name": "rand mage spell 01"
+  },
+  {
+    "id": 13201,
+    "name": "rand necromancer death"
+  },
+  {
+    "id": 13202,
+    "name": "rand shade magic cast"
+  },
+  {
+    "id": 13203,
+    "name": "rand shade magic proj"
+  },
+  {
+    "id": 13204,
+    "name": "occult necrolord death"
+  },
+  {
+    "id": 13205,
+    "name": "occult necrolord hit"
+  },
+  {
+    "id": 13206,
+    "name": "occult necrolord raise dead"
+  },
+  {
+    "id": 13207,
+    "name": "occult necrolord raise dead impact"
+  },
+  {
+    "id": 13208,
+    "name": "occult necrolord raise dead projectile"
+  },
+  {
+    "id": 13209,
+    "name": "rand boss seeker death"
+  },
+  {
+    "id": 13210,
+    "name": "rand boss seeker groundpound charge"
+  },
+  {
+    "id": 13211,
+    "name": "rand boss seeker hit"
+  },
+  {
+    "id": 13212,
+    "name": "rand boss seeker magic ranged attack"
+  },
+  {
+    "id": 13213,
+    "name": "rand boss seeker shreek"
+  },
+  {
+    "id": 13214,
+    "name": "rand boss seeker sun stare"
+  },
+  {
+    "id": 13215,
+    "name": "rand nested seeker sear impact"
+  },
+  {
+    "id": 13216,
+    "name": "rand seeker groundpound impact"
+  },
+  {
+    "id": 13217,
+    "name": "rand seeker groundpound spotanim charge"
+  },
+  {
+    "id": 13218,
+    "name": "rand rambo bow fire 1"
+  },
+  {
+    "id": 13219,
+    "name": "rand rambo bow fire 2"
+  },
+  {
+    "id": 13220,
+    "name": "rand rambo bow fire 3"
+  },
+  {
+    "id": 13221,
+    "name": "rand rambo bow fire 4"
+  },
+  {
+    "id": 13222,
+    "name": "rand rambo bow fire 5"
+  },
+  {
+    "id": 13223,
+    "name": "rand rambo bow fire 6"
+  },
+  {
+    "id": 13224,
+    "name": "rand rambo bow fire 7"
+  },
+  {
+    "id": 13225,
+    "name": "rand rambo bow fire 8"
+  },
+  {
+    "id": 13226,
+    "name": "rand rambo concession impact 1"
+  },
+  {
+    "id": 13227,
+    "name": "rand rambo concession impact 2"
+  },
+  {
+    "id": 13228,
+    "name": "rand rambo concession impact 3"
+  },
+  {
+    "id": 13229,
+    "name": "rand rambo concession impact 4"
+  },
+  {
+    "id": 13230,
+    "name": "rand rambo death"
+  },
+  {
+    "id": 13231,
+    "name": "rand rambo hit"
+  },
+  {
+    "id": 13232,
+    "name": "rand rambo pindown impact 1"
+  },
+  {
+    "id": 13233,
+    "name": "rand rambo pindown impact 2"
+  },
+  {
+    "id": 13234,
+    "name": "rand rambo pindown impact 3"
+  },
+  {
+    "id": 13235,
+    "name": "rand rambo pindown impact 4"
+  },
+  {
+    "id": 13236,
+    "name": "rand eliteguardian attack impact 1"
+  },
+  {
+    "id": 13237,
+    "name": "rand eliteguardian attack impact 2"
+  },
+  {
+    "id": 13238,
+    "name": "rand eliteguardian attack impact 3"
+  },
+  {
+    "id": 13239,
+    "name": "rand eliteguardian attack impact 4"
+  },
+  {
+    "id": 13240,
+    "name": "rand eliteguardian attack roar 1"
+  },
+  {
+    "id": 13241,
+    "name": "rand eliteguardian attack roar 2"
+  },
+  {
+    "id": 13242,
+    "name": "rand eliteguardian attack roar 3"
+  },
+  {
+    "id": 13243,
+    "name": "rand eliteguardian attack swipe 1"
+  },
+  {
+    "id": 13244,
+    "name": "rand eliteguardian attack swipe 2"
+  },
+  {
+    "id": 13245,
+    "name": "rand eliteguardian attack swipe 3"
+  },
+  {
+    "id": 13246,
+    "name": "rand eliteguardian attack swipe 4"
+  },
+  {
+    "id": 13247,
+    "name": "rand eliteguardian death"
+  },
+  {
+    "id": 13248,
+    "name": "rand eliteguardian defend impact 1"
+  },
+  {
+    "id": 13249,
+    "name": "rand eliteguardian defend impact 2"
+  },
+  {
+    "id": 13250,
+    "name": "rand eliteguardian defend impact 3"
+  },
+  {
+    "id": 13251,
+    "name": "rand eliteguardian defend impact 4"
+  },
+  {
+    "id": 13252,
+    "name": "rand eliteguardian hit"
+  },
+  {
+    "id": 13253,
+    "name": "rand eliteguardian run 1"
+  },
+  {
+    "id": 13254,
+    "name": "rand eliteguardian run 2"
+  },
+  {
+    "id": 13255,
+    "name": "rand eliteguardian skull attack impact"
+  },
+  {
+    "id": 13256,
+    "name": "rand eliteguardian skull attack roar"
+  },
+  {
+    "id": 13257,
+    "name": "rand eliteguardian skull attack swipe"
+  },
+  {
+    "id": 13258,
+    "name": "rand eliteguardian spotanim"
+  },
+  {
+    "id": 13259,
+    "name": "rand eliteguardian stun hit"
+  },
+  {
+    "id": 13260,
+    "name": "rand ihlakhizan bgsound"
+  },
+  {
+    "id": 13261,
+    "name": "rand ihlakhizan death"
+  },
+  {
+    "id": 13262,
+    "name": "rand ihlakhizan death snap"
+  },
+  {
+    "id": 13263,
+    "name": "rand ihlakhizan gloopy tear launch"
+  },
+  {
+    "id": 13264,
+    "name": "rand ihlakhizan gloopy tears spotanim 1"
+  },
+  {
+    "id": 13265,
+    "name": "rand ihlakhizan gloopy tears spotanim 2"
+  },
+  {
+    "id": 13266,
+    "name": "rand ihlakhizan gloopy tears spotanim 3"
+  },
+  {
+    "id": 13267,
+    "name": "rand ihlakhizan gloopy tears spotanim 4"
+  },
+  {
+    "id": 13268,
+    "name": "rand ihlakhizan glow attack spotanim"
+  },
+  {
+    "id": 13269,
+    "name": "rand ihlakhizan hit"
+  },
+  {
+    "id": 13270,
+    "name": "rand ihlakhizan magic attack impact"
+  },
+  {
+    "id": 13271,
+    "name": "rand ihlakhizan magic attack spotanim"
+  },
+  {
+    "id": 13272,
+    "name": "rand ihlakhizan melee attack 1"
+  },
+  {
+    "id": 13273,
+    "name": "rand ihlakhizan melee attack 2"
+  },
+  {
+    "id": 13274,
+    "name": "rand ihlakhizan melee attack 3"
+  },
+  {
+    "id": 13275,
+    "name": "rand ihlakhizan melee attack 4"
+  },
+  {
+    "id": 13276,
+    "name": "rand ihlakhizan move down"
+  },
+  {
+    "id": 13277,
+    "name": "rand ihlakhizan move up"
+  },
+  {
+    "id": 13278,
+    "name": "rand ihlakhizan static"
+  },
+  {
+    "id": 13279,
+    "name": "rand ihlakhizan swell"
+  },
+  {
+    "id": 13280,
+    "name": "rand skeletal archmage cast 1"
+  },
+  {
+    "id": 13281,
+    "name": "rand skeletal archmage cast 2"
+  },
+  {
+    "id": 13282,
+    "name": "rand skeletal archmage cast 3"
+  },
+  {
+    "id": 13283,
+    "name": "rand skeletal archmage cast 4"
+  },
+  {
+    "id": 13284,
+    "name": "rand skeletal archmage death"
+  },
+  {
+    "id": 13285,
+    "name": "rand skeletal archmage hit"
+  },
+  {
+    "id": 13286,
+    "name": "rand skeletal archmage ibanblast cast 1"
+  },
+  {
+    "id": 13287,
+    "name": "rand skeletal archmage ibanblast cast 2"
+  },
+  {
+    "id": 13288,
+    "name": "rand skeletal archmage ibanblast cast 3"
+  },
+  {
+    "id": 13289,
+    "name": "rand skeletal archmage ibanblast cast 4"
+  },
+  {
+    "id": 13290,
+    "name": "rand skeletal archmage ibanblast cast 5"
+  },
+  {
+    "id": 13291,
+    "name": "rand skeletal archmage ibanblast cast 6"
+  },
+  {
+    "id": 13292,
+    "name": "rand skeletal archmage roar 1"
+  },
+  {
+    "id": 13293,
+    "name": "rand skeletal archmage roar 2"
+  },
+  {
+    "id": 13294,
+    "name": "rand skeletal archmage roar 3"
+  },
+  {
+    "id": 13295,
+    "name": "rand trio hit"
+  },
+  {
+    "id": 13296,
+    "name": "rand trio mage death"
+  },
+  {
+    "id": 13297,
+    "name": "rand trio mage hit"
+  },
+  {
+    "id": 13298,
+    "name": "rand trio melee death"
+  },
+  {
+    "id": 13299,
+    "name": "rand trio melee hit"
+  },
+  {
+    "id": 13300,
+    "name": "rand trio ranger death"
+  },
+  {
+    "id": 13301,
+    "name": "rand trio ranger hit"
+  },
+  {
+    "id": 13302,
+    "name": "rand skeleton mage spell"
+  },
+  {
+    "id": 13303,
+    "name": "rand skeleton skull impact"
+  },
+  {
+    "id": 13304,
+    "name": "rand behemoth stomp bgsound"
+  },
+  {
+    "id": 13305,
+    "name": "rand behemoth stomp boulder clear"
+  },
+  {
+    "id": 13306,
+    "name": "rand behemoth stomp death part a 1"
+  },
+  {
+    "id": 13307,
+    "name": "rand behemoth stomp death part a 2"
+  },
+  {
+    "id": 13308,
+    "name": "rand behemoth stomp magic attack"
+  },
+  {
+    "id": 13309,
+    "name": "rand behemoth stomp magic impact 1"
+  },
+  {
+    "id": 13310,
+    "name": "rand behemoth stomp magic impact 2"
+  },
+  {
+    "id": 13311,
+    "name": "rand behemoth stomp magic impact 3"
+  },
+  {
+    "id": 13312,
+    "name": "rand behemoth stomp magic impact 4"
+  },
+  {
+    "id": 13313,
+    "name": "rand behemoth stomp ranged impact"
+  },
+  {
+    "id": 13314,
+    "name": "rand behemoth stomp ready random a"
+  },
+  {
+    "id": 13315,
+    "name": "rand behemoth stomp ready random b"
+  },
+  {
+    "id": 13316,
+    "name": "rand behemoth stomp ready random c"
+  },
+  {
+    "id": 13317,
+    "name": "rand behemoth stomp regenerate"
+  },
+  {
+    "id": 13318,
+    "name": "rand behemoth stomp regenerate complete"
+  },
+  {
+    "id": 13319,
+    "name": "rand behemoth stomp regenerate disrupt"
+  },
+  {
+    "id": 13320,
+    "name": "rand behemoth stomp shake"
+  },
+  {
+    "id": 13321,
+    "name": "rand behemoth stomp special attack"
+  },
+  {
+    "id": 13322,
+    "name": "rand behemoth stomp special attack powerup"
+  },
+  {
+    "id": 13323,
+    "name": "rand boss stomp attack roar 1"
+  },
+  {
+    "id": 13324,
+    "name": "rand boss stomp attack roar 2"
+  },
+  {
+    "id": 13325,
+    "name": "rand boss stomp attack roar 3"
+  },
+  {
+    "id": 13326,
+    "name": "rand boss stomp attack swipe 1"
+  },
+  {
+    "id": 13327,
+    "name": "rand boss stomp attack swipe 2"
+  },
+  {
+    "id": 13328,
+    "name": "rand boss stomp attack swipe 3"
+  },
+  {
+    "id": 13329,
+    "name": "rand boss stomp attack swipe 4"
+  },
+  {
+    "id": 13330,
+    "name": "rand boss stomp attack swipe 5"
+  },
+  {
+    "id": 13331,
+    "name": "rand boss stomp attack swipe 6"
+  },
+  {
+    "id": 13332,
+    "name": "rand boss stomp death fall"
+  },
+  {
+    "id": 13333,
+    "name": "rand boss stomp death roar"
+  },
+  {
+    "id": 13334,
+    "name": "rand boss stomp defend sound"
+  },
+  {
+    "id": 13335,
+    "name": "rand boss stomp eating corpse ready 1"
+  },
+  {
+    "id": 13336,
+    "name": "rand boss stomp eating corpse ready 2"
+  },
+  {
+    "id": 13337,
+    "name": "rand boss stomp eating corpse ready 3"
+  },
+  {
+    "id": 13338,
+    "name": "rand boss stomp eating corpse ready 4"
+  },
+  {
+    "id": 13339,
+    "name": "rand boss stomp eating corpse ready 5"
+  },
+  {
+    "id": 13340,
+    "name": "rand boss stomp eating corpse ready 6"
+  },
+  {
+    "id": 13341,
+    "name": "rand boss stomp eating corpse ready 7"
+  },
+  {
+    "id": 13342,
+    "name": "rand boss stomp eating corpse ready 8"
+  },
+  {
+    "id": 13343,
+    "name": "rand boss stomp eating corpse ready 9"
+  },
+  {
+    "id": 13344,
+    "name": "rand boss stomp eating corpse ready b1"
+  },
+  {
+    "id": 13345,
+    "name": "rand boss stomp eating corpse ready b2"
+  },
+  {
+    "id": 13346,
+    "name": "rand boss stomp eating corpse ready b3"
+  },
+  {
+    "id": 13347,
+    "name": "rand boss stomp eating corpse ready b4"
+  },
+  {
+    "id": 13348,
+    "name": "rand boss stomp magic attack 1"
+  },
+  {
+    "id": 13349,
+    "name": "rand boss stomp magic attack 2"
+  },
+  {
+    "id": 13350,
+    "name": "rand boss stomp magic attack 3"
+  },
+  {
+    "id": 13351,
+    "name": "rand boss stomp magic attack 4"
+  },
+  {
+    "id": 13352,
+    "name": "rand boss stomp ranged attack 1"
+  },
+  {
+    "id": 13353,
+    "name": "rand boss stomp ranged attack 2"
+  },
+  {
+    "id": 13354,
+    "name": "rand boss stomp ranged attack 3"
+  },
+  {
+    "id": 13355,
+    "name": "rand boss stomp ranged attack 4"
+  },
+  {
+    "id": 13356,
+    "name": "rand boss stomp ready breathing"
+  },
+  {
+    "id": 13357,
+    "name": "rand boss stomp ready random inhale"
+  },
+  {
+    "id": 13358,
+    "name": "rand oclt behemoth crystal change"
+  },
+  {
+    "id": 13359,
+    "name": "rand oclt behemoth crystal loop"
+  },
+  {
+    "id": 13360,
+    "name": "rand oclt behemoth death"
+  },
+  {
+    "id": 13361,
+    "name": "rand oclt behemoth defend"
+  },
+  {
+    "id": 13362,
+    "name": "rand oclt behemoth defend fall"
+  },
+  {
+    "id": 13363,
+    "name": "rand oclt behemoth ground last"
+  },
+  {
+    "id": 13364,
+    "name": "rand oclt behemoth ground stamp"
+  },
+  {
+    "id": 13365,
+    "name": "rand oclt behemoth magic attack first"
+  },
+  {
+    "id": 13366,
+    "name": "rand oclt behemoth magic attack second"
+  },
+  {
+    "id": 13367,
+    "name": "rand oclt behemoth magic boulder impact"
+  },
+  {
+    "id": 13368,
+    "name": "rand oclt behemoth puke"
+  },
+  {
+    "id": 13369,
+    "name": "rand oclt behemoth ranged growl"
+  },
+  {
+    "id": 13370,
+    "name": "rand oclt behemoth special end"
+  },
+  {
+    "id": 13371,
+    "name": "rand oclt behemoth special roar"
+  },
+  {
+    "id": 13372,
+    "name": "rand oclt behemoth special spotanim end"
+  },
+  {
+    "id": 13373,
+    "name": "rand oclt behemoth special spotanim loop"
+  },
+  {
+    "id": 13374,
+    "name": "rand oclt behemoth special spotanim start"
+  },
+  {
+    "id": 13375,
+    "name": "rand oclt behemoth special start"
+  },
+  {
+    "id": 13376,
+    "name": "rand oclt behemoth walk"
+  },
+  {
+    "id": 13377,
+    "name": "rand gluttonous behemoth magic proj"
+  },
+  {
+    "id": 13378,
+    "name": "rand swallowed by shadows spotanim"
+  },
+  {
+    "id": 13379,
+    "name": "rand swallowed by shadows spotanim b1"
+  },
+  {
+    "id": 13380,
+    "name": "rand swallowed by shadows spotanim b2"
+  },
+  {
+    "id": 13381,
+    "name": "rand torn death"
+  },
+  {
+    "id": 13382,
+    "name": "rand torn death scream"
+  },
+  {
+    "id": 13383,
+    "name": "rand torn eye death"
+  },
+  {
+    "id": 13384,
+    "name": "rand torn eye hit 1"
+  },
+  {
+    "id": 13385,
+    "name": "rand torn eye hit 2"
+  },
+  {
+    "id": 13386,
+    "name": "rand torn eye hit 3"
+  },
+  {
+    "id": 13387,
+    "name": "rand torn eye hit 4"
+  },
+  {
+    "id": 13388,
+    "name": "rand torn eye hit 5"
+  },
+  {
+    "id": 13389,
+    "name": "rand torn eye magic fire"
+  },
+  {
+    "id": 13390,
+    "name": "rand torn eye magic impact"
+  },
+  {
+    "id": 13391,
+    "name": "rand torn hit 1"
+  },
+  {
+    "id": 13392,
+    "name": "rand torn hit 2"
+  },
+  {
+    "id": 13393,
+    "name": "rand torn hit 3"
+  },
+  {
+    "id": 13394,
+    "name": "rand torn hit 4"
+  },
+  {
+    "id": 13395,
+    "name": "rand torn hit 5"
+  },
+  {
+    "id": 13396,
+    "name": "rand torn hit 6"
+  },
+  {
+    "id": 13397,
+    "name": "rand torn lose eye scream"
+  },
+  {
+    "id": 13398,
+    "name": "rand torn magic fire"
+  },
+  {
+    "id": 13399,
+    "name": "rand torn magic impact"
+  },
+  {
+    "id": 13400,
+    "name": "rand torn melee ground clear fall"
+  },
+  {
+    "id": 13401,
+    "name": "rand torn melee ground clear scream"
+  },
+  {
+    "id": 13402,
+    "name": "rand torn melee magic turn"
+  },
+  {
+    "id": 13403,
+    "name": "rand torn melee shake"
+  },
+  {
+    "id": 13404,
+    "name": "rand torn melee slash"
+  },
+  {
+    "id": 13405,
+    "name": "rand torn melee slash2"
+  },
+  {
+    "id": 13406,
+    "name": "rand torn melee stab"
+  },
+  {
+    "id": 13407,
+    "name": "rand torn melee stab2"
+  },
+  {
+    "id": 13408,
+    "name": "rand troll death"
+  },
+  {
+    "id": 13409,
+    "name": "rand troll defend"
+  },
+  {
+    "id": 13410,
+    "name": "rand troll flash freeze magic"
+  },
+  {
+    "id": 13411,
+    "name": "rand troll flash freeze magic spotanim land"
+  },
+  {
+    "id": 13412,
+    "name": "rand troll flash freeze magic spotanim shine"
+  },
+  {
+    "id": 13413,
+    "name": "rand troll flash freeze vox1"
+  },
+  {
+    "id": 13414,
+    "name": "rand troll flash freeze vox2"
+  },
+  {
+    "id": 13415,
+    "name": "rand troll flash freeze vox3"
+  },
+  {
+    "id": 13416,
+    "name": "rand troll ice smash spotanim ice"
+  },
+  {
+    "id": 13417,
+    "name": "rand troll ice smash vox"
+  },
+  {
+    "id": 13418,
+    "name": "rand troll ice smash vox1"
+  },
+  {
+    "id": 13419,
+    "name": "rand troll ice smash vox2"
+  },
+  {
+    "id": 13420,
+    "name": "rand troll ice smash vox3"
+  },
+  {
+    "id": 13421,
+    "name": "rand troll stalacatraz swoosh"
+  },
+  {
+    "id": 13422,
+    "name": "rand troll stalacatraz vox"
+  },
+  {
+    "id": 13423,
+    "name": "rand troll stalagmite clone spot ice"
+  },
+  {
+    "id": 13424,
+    "name": "rand troll stalagmite clone swoosh"
+  },
+  {
+    "id": 13425,
+    "name": "rand troll stalagmite clone swoosh1"
+  },
+  {
+    "id": 13426,
+    "name": "rand troll stalagmite clone swoosh2"
+  },
+  {
+    "id": 13427,
+    "name": "rand troll stalagmite clone swoosh3"
+  },
+  {
+    "id": 13428,
+    "name": "rand troll stalagmite clone swoosh4"
+  },
+  {
+    "id": 13429,
+    "name": "rand wrpd blink magic atk1"
+  },
+  {
+    "id": 13430,
+    "name": "rand wrpd blink magic impact1"
+  },
+  {
+    "id": 13431,
+    "name": "rand wrpd blink wall lower1"
+  },
+  {
+    "id": 13432,
+    "name": "rand wrpd blink wall raise1"
+  },
+  {
+    "id": 13433,
+    "name": "rand warped devourer breath in 1"
+  },
+  {
+    "id": 13434,
+    "name": "rand warped devourer breath out 1"
+  },
+  {
+    "id": 13435,
+    "name": "rand warped devourer death roar 1"
+  },
+  {
+    "id": 13436,
+    "name": "rand warped devourer defend 1"
+  },
+  {
+    "id": 13437,
+    "name": "rand warped devourer defend 2"
+  },
+  {
+    "id": 13438,
+    "name": "rand warped devourer defend 3"
+  },
+  {
+    "id": 13439,
+    "name": "rand warped devourer defend 4"
+  },
+  {
+    "id": 13440,
+    "name": "rand warped devourer defend 5"
+  },
+  {
+    "id": 13441,
+    "name": "rand warped devourer ground clear swipe 1"
+  },
+  {
+    "id": 13442,
+    "name": "rand warped devourer ground clear swipe 2"
+  },
+  {
+    "id": 13443,
+    "name": "rand warped devourer ground clear swipe 3"
+  },
+  {
+    "id": 13444,
+    "name": "rand warped devourer ground clear swipe 4"
+  },
+  {
+    "id": 13445,
+    "name": "rand warped devourer ground clear swipe 5"
+  },
+  {
+    "id": 13446,
+    "name": "rand warped devourer ground clear swipe 6"
+  },
+  {
+    "id": 13447,
+    "name": "rand warped devourer prayer 1"
+  },
+  {
+    "id": 13448,
+    "name": "rand warped devourer prayer 2"
+  },
+  {
+    "id": 13449,
+    "name": "rand warped devourer prayer 3"
+  },
+  {
+    "id": 13450,
+    "name": "rand warped devourer ready 1"
+  },
+  {
+    "id": 13451,
+    "name": "rand warped devourer ready 2"
+  },
+  {
+    "id": 13452,
+    "name": "rand warped devourer ready 3"
+  },
+  {
+    "id": 13453,
+    "name": "rand warped devourer walk 1"
+  },
+  {
+    "id": 13454,
+    "name": "rand warped devourer walk 2"
+  },
+  {
+    "id": 13455,
+    "name": "rand warped devourer walk 3"
+  },
+  {
+    "id": 13456,
+    "name": "rand warped devourer walk 4"
+  },
+  {
+    "id": 13457,
+    "name": "rand warped devourer walk 5"
+  },
+  {
+    "id": 13458,
+    "name": "rand warped knight defend1"
+  },
+  {
+    "id": 13459,
+    "name": "rand warped knight defend2"
+  },
+  {
+    "id": 13460,
+    "name": "rand warped knight defend3"
+  },
+  {
+    "id": 13461,
+    "name": "rand warped knight defend4"
+  },
+  {
+    "id": 13462,
+    "name": "rand wrpd knight attack1"
+  },
+  {
+    "id": 13463,
+    "name": "rand wrpd knight attack2"
+  },
+  {
+    "id": 13464,
+    "name": "rand wrpd knight attack3"
+  },
+  {
+    "id": 13465,
+    "name": "rand wrpd knight attack4"
+  },
+  {
+    "id": 13466,
+    "name": "rand wrpd knight death1"
+  },
+  {
+    "id": 13467,
+    "name": "rand wrpd knight stare1"
+  },
+  {
+    "id": 13468,
+    "name": "rand staff pummel 1"
+  },
+  {
+    "id": 13469,
+    "name": "rand staff pummel 2"
+  },
+  {
+    "id": 13470,
+    "name": "rand staff pummel 3"
+  },
+  {
+    "id": 13471,
+    "name": "rand staff pummel 4"
+  },
+  {
+    "id": 13472,
+    "name": "rand door"
+  },
+  {
+    "id": 13473,
+    "name": "rand door farming unlock"
+  },
+  {
+    "id": 13474,
+    "name": "rand door firemaking fail"
+  },
+  {
+    "id": 13475,
+    "name": "rand door firemaking unlock"
+  },
+  {
+    "id": 13476,
+    "name": "rand door floor spikes triggered"
+  },
+  {
+    "id": 13477,
+    "name": "rand door herblore fail"
+  },
+  {
+    "id": 13478,
+    "name": "rand door herblore unlock"
+  },
+  {
+    "id": 13479,
+    "name": "rand door magic fail"
+  },
+  {
+    "id": 13480,
+    "name": "rand door magic fail reverse"
+  },
+  {
+    "id": 13481,
+    "name": "rand door magic ready"
+  },
+  {
+    "id": 13482,
+    "name": "rand door magic unlock"
+  },
+  {
+    "id": 13483,
+    "name": "rand door magic unlock disappear"
+  },
+  {
+    "id": 13484,
+    "name": "rand door prayer fail"
+  },
+  {
+    "id": 13485,
+    "name": "rand door prayer unlock"
+  },
+  {
+    "id": 13486,
+    "name": "rand door rune fail light"
+  },
+  {
+    "id": 13487,
+    "name": "rand door rune fail sine"
+  },
+  {
+    "id": 13488,
+    "name": "rand door rune ready1"
+  },
+  {
+    "id": 13489,
+    "name": "rand door rune ready2"
+  },
+  {
+    "id": 13490,
+    "name": "rand door rune ready3"
+  },
+  {
+    "id": 13491,
+    "name": "rand door rune ready4"
+  },
+  {
+    "id": 13492,
+    "name": "rand door rune unlock"
+  },
+  {
+    "id": 13493,
+    "name": "rand door strength unlock"
+  },
+  {
+    "id": 13494,
+    "name": "rand door symbol ready"
+  },
+  {
+    "id": 13495,
+    "name": "rand door thieving chains1"
+  },
+  {
+    "id": 13496,
+    "name": "rand door thieving chains2"
+  },
+  {
+    "id": 13497,
+    "name": "rand door thieving chains3"
+  },
+  {
+    "id": 13498,
+    "name": "rand door thieving click"
+  },
+  {
+    "id": 13499,
+    "name": "rand door woodcutting unlock1"
+  },
+  {
+    "id": 13500,
+    "name": "rand door woodcutting unlock2"
+  },
+  {
+    "id": 13501,
+    "name": "rand door woodcutting unlock3"
+  },
+  {
+    "id": 13502,
+    "name": "rand door woodcutting unlock collapse"
+  },
+  {
+    "id": 13503,
+    "name": "rand end of dungeon door open"
+  },
+  {
+    "id": 13504,
+    "name": "rand oclt cell door close"
+  },
+  {
+    "id": 13505,
+    "name": "rand oclt door close"
+  },
+  {
+    "id": 13506,
+    "name": "rand oclt door open"
+  },
+  {
+    "id": 13507,
+    "name": "rand interface boom-old"
+  },
+  {
+    "id": 13508,
+    "name": "rand interface boom"
+  },
+  {
+    "id": 13509,
+    "name": "rand interface boom short"
+  },
+  {
+    "id": 13510,
+    "name": "rand interface final boom"
+  },
+  {
+    "id": 13511,
+    "name": "rand interface negative"
+  },
+  {
+    "id": 13512,
+    "name": "rand interface positive"
+  },
+  {
+    "id": 13513,
+    "name": "rand interface ring select"
+  },
+  {
+    "id": 13514,
+    "name": "rand interface select level"
+  },
+  {
+    "id": 13515,
+    "name": "rand interface size"
+  },
+  {
+    "id": 13516,
+    "name": "rand interface ticker-old"
+  },
+  {
+    "id": 13517,
+    "name": "rand interface ticker"
+  },
+  {
+    "id": 13518,
+    "name": "rand interface ticker high"
+  },
+  {
+    "id": 13519,
+    "name": "rand interface xp"
+  },
+  {
+    "id": 13520,
+    "name": "rand party buttons"
+  },
+  {
+    "id": 13521,
+    "name": "rand select floor mouseover"
+  },
+  {
+    "id": 13522,
+    "name": "rand shop coins"
+  },
+  {
+    "id": 13523,
+    "name": "rand bless spirit"
+  },
+  {
+    "id": 13524,
+    "name": "rand bridge winch"
+  },
+  {
+    "id": 13525,
+    "name": "rand chop flower1"
+  },
+  {
+    "id": 13526,
+    "name": "rand chop flower2"
+  },
+  {
+    "id": 13527,
+    "name": "rand chop flower3"
+  },
+  {
+    "id": 13528,
+    "name": "rand chop flower4"
+  },
+  {
+    "id": 13529,
+    "name": "rand drop rock mistake"
+  },
+  {
+    "id": 13530,
+    "name": "rand ferret fall down hole"
+  },
+  {
+    "id": 13531,
+    "name": "rand flow loop"
+  },
+  {
+    "id": 13532,
+    "name": "rand flowers die"
+  },
+  {
+    "id": 13533,
+    "name": "rand gas"
+  },
+  {
+    "id": 13534,
+    "name": "rand ghostkey open sarcophagus"
+  },
+  {
+    "id": 13535,
+    "name": "rand hammer miss"
+  },
+  {
+    "id": 13536,
+    "name": "rand hammer pillar1"
+  },
+  {
+    "id": 13537,
+    "name": "rand hammer pillar2"
+  },
+  {
+    "id": 13538,
+    "name": "rand hammer pillar3"
+  },
+  {
+    "id": 13539,
+    "name": "rand jammed bridge extend"
+  },
+  {
+    "id": 13540,
+    "name": "rand lights out flip 1"
+  },
+  {
+    "id": 13541,
+    "name": "rand lights out flip 2"
+  },
+  {
+    "id": 13542,
+    "name": "rand monolith activate"
+  },
+  {
+    "id": 13543,
+    "name": "rand monolith state a"
+  },
+  {
+    "id": 13544,
+    "name": "rand monolith state b"
+  },
+  {
+    "id": 13545,
+    "name": "rand monolith state c"
+  },
+  {
+    "id": 13546,
+    "name": "rand monolith state d"
+  },
+  {
+    "id": 13547,
+    "name": "rand player repair bridge"
+  },
+  {
+    "id": 13548,
+    "name": "rand pondskater getkey"
+  },
+  {
+    "id": 13549,
+    "name": "rand pondskater move"
+  },
+  {
+    "id": 13550,
+    "name": "rand pondskater open"
+  },
+  {
+    "id": 13551,
+    "name": "rand powerup lodestone"
+  },
+  {
+    "id": 13552,
+    "name": "rand pressure plate"
+  },
+  {
+    "id": 13553,
+    "name": "rand push barrel"
+  },
+  {
+    "id": 13554,
+    "name": "rand push block blue"
+  },
+  {
+    "id": 13555,
+    "name": "rand push block green"
+  },
+  {
+    "id": 13556,
+    "name": "rand push block pulse"
+  },
+  {
+    "id": 13557,
+    "name": "rand push block violet"
+  },
+  {
+    "id": 13558,
+    "name": "rand push block yellow"
+  },
+  {
+    "id": 13559,
+    "name": "rand rotate shelf"
+  },
+  {
+    "id": 13560,
+    "name": "rand shattering statue"
+  },
+  {
+    "id": 13561,
+    "name": "rand slide activate button"
+  },
+  {
+    "id": 13562,
+    "name": "rand slide puzzle 1"
+  },
+  {
+    "id": 13563,
+    "name": "rand slide puzzle 2"
+  },
+  {
+    "id": 13564,
+    "name": "rand slide puzzle 3"
+  },
+  {
+    "id": 13565,
+    "name": "rand slide puzzle 4"
+  },
+  {
+    "id": 13566,
+    "name": "rand statue debris falling"
+  },
+  {
+    "id": 13567,
+    "name": "rand statue move"
+  },
+  {
+    "id": 13568,
+    "name": "rand synch switch fail"
+  },
+  {
+    "id": 13569,
+    "name": "rand throw fish"
+  },
+  {
+    "id": 13570,
+    "name": "rand throw fish land"
+  },
+  {
+    "id": 13571,
+    "name": "rand uproot flower1"
+  },
+  {
+    "id": 13572,
+    "name": "rand vial mix smoke"
+  },
+  {
+    "id": 13573,
+    "name": "rand wake the guards trash"
+  },
+  {
+    "id": 13574,
+    "name": "rand wake the guards trash quiet"
+  },
+  {
+    "id": 13575,
+    "name": "rand wake the guards trash quiet2"
+  },
+  {
+    "id": 13576,
+    "name": "rand wake the guards trash quiet3"
+  },
+  {
+    "id": 13577,
+    "name": "rand wake the guards trash quiet4"
+  },
+  {
+    "id": 13578,
+    "name": "rand skillcape part 1"
+  },
+  {
+    "id": 13579,
+    "name": "rand grapple throw"
+  },
+  {
+    "id": 13580,
+    "name": "rand grapple tightrope"
+  },
+  {
+    "id": 13581,
+    "name": "rand tightrope slip"
+  },
+  {
+    "id": 13582,
+    "name": "rand mix vial"
+  },
+  {
+    "id": 13583,
+    "name": "rand hunting trap fall"
+  },
+  {
+    "id": 13584,
+    "name": "rand hunting trap fall short"
+  },
+  {
+    "id": 13585,
+    "name": "rand mine 1"
+  },
+  {
+    "id": 13586,
+    "name": "rand mine 2"
+  },
+  {
+    "id": 13587,
+    "name": "rand mine 3"
+  },
+  {
+    "id": 13588,
+    "name": "rand mine 4"
+  },
+  {
+    "id": 13589,
+    "name": "rand mine 5"
+  },
+  {
+    "id": 13590,
+    "name": "rand mine 6"
+  },
+  {
+    "id": 13591,
+    "name": "rand familiar boost spotanim"
+  },
+  {
+    "id": 13592,
+    "name": "rand familiar charge spot"
+  },
+  {
+    "id": 13593,
+    "name": "rand familiar heal player impact"
+  },
+  {
+    "id": 13594,
+    "name": "rand familiar heal player impact reverse"
+  },
+  {
+    "id": 13595,
+    "name": "rand familiar heal spotanim"
+  },
+  {
+    "id": 13596,
+    "name": "rand familiar magic 1a"
+  },
+  {
+    "id": 13597,
+    "name": "rand familiar magic 1b"
+  },
+  {
+    "id": 13598,
+    "name": "rand familiar magic 2a"
+  },
+  {
+    "id": 13599,
+    "name": "rand familiar magic 2b"
+  },
+  {
+    "id": 13600,
+    "name": "rand familiar magic 3a"
+  },
+  {
+    "id": 13601,
+    "name": "rand familiar magic 3b"
+  },
+  {
+    "id": 13602,
+    "name": "rand familiar magic 4a"
+  },
+  {
+    "id": 13603,
+    "name": "rand familiar magic 4b"
+  },
+  {
+    "id": 13604,
+    "name": "rand familiar swipe 1"
+  },
+  {
+    "id": 13605,
+    "name": "rand familiar swipe 2"
+  },
+  {
+    "id": 13606,
+    "name": "rand familiar swipe 3"
+  },
+  {
+    "id": 13607,
+    "name": "rand familiar swipe 4"
+  },
+  {
+    "id": 13608,
+    "name": "rand mage familiar magic attack impact"
+  },
+  {
+    "id": 13609,
+    "name": "rand mage familiar magic special attack impact"
+  },
+  {
+    "id": 13610,
+    "name": "rand fremmy bell 1"
+  },
+  {
+    "id": 13611,
+    "name": "rand fremmy bell 2"
+  },
+  {
+    "id": 13612,
+    "name": "rand fremmy horn"
+  },
+  {
+    "id": 13613,
+    "name": "rand slip down ice"
+  },
+  {
+    "id": 13614,
+    "name": "rand slip down ice part 2"
+  },
+  {
+    "id": 13615,
+    "name": "rand tent wind bgsound"
+  },
+  {
+    "id": 13616,
+    "name": "rand wind cloth 1"
+  },
+  {
+    "id": 13617,
+    "name": "rand wind cloth 2"
+  },
+  {
+    "id": 13618,
+    "name": "rand wind cloth 3"
+  },
+  {
+    "id": 13619,
+    "name": "rand wind cloth 4"
+  },
+  {
+    "id": 13620,
+    "name": "tg raeun att chain crackle whoosh 01"
+  },
+  {
+    "id": 13621,
+    "name": "tg raeun attack forward whoosh 01"
+  },
+  {
+    "id": 13622,
+    "name": "tg raeun attack whoosh 01"
+  },
+  {
+    "id": 13623,
+    "name": "tg raeun attack whoosh back 01"
+  },
+  {
+    "id": 13624,
+    "name": "tg raeun attack whoosh back chains 01"
+  },
+  {
+    "id": 13625,
+    "name": "tg raeun chains rattle 01"
+  },
+  {
+    "id": 13626,
+    "name": "tg raeun chains wrap 01"
+  },
+  {
+    "id": 13627,
+    "name": "tg raeun death 01"
+  },
+  {
+    "id": 13628,
+    "name": "tg raeun death fall 01"
+  },
+  {
+    "id": 13629,
+    "name": "tg raeun death raise 01"
+  },
+  {
+    "id": 13630,
+    "name": "tg raeun death scream 01"
+  },
+  {
+    "id": 13631,
+    "name": "tg raeun defend 01"
+  },
+  {
+    "id": 13632,
+    "name": "tg raeun despawn crackle 01"
+  },
+  {
+    "id": 13633,
+    "name": "tg raeun despawn whoosh 01"
+  },
+  {
+    "id": 13634,
+    "name": "tg raeun intro scream 01"
+  },
+  {
+    "id": 13635,
+    "name": "tg raeun soul prison lunge 01"
+  },
+  {
+    "id": 13636,
+    "name": "tg raeun soul prison prep 01"
+  },
+  {
+    "id": 13637,
+    "name": "tg raeun spawn part1 01"
+  },
+  {
+    "id": 13638,
+    "name": "tg raeun spawn part1 02"
+  },
+  {
+    "id": 13639,
+    "name": "tg raeun spawn part1 03"
+  },
+  {
+    "id": 13640,
+    "name": "tg raeun spawn part1 04"
+  },
+  {
+    "id": 13641,
+    "name": "tg raeun spec att chain charge 01"
+  },
+  {
+    "id": 13642,
+    "name": "tg raeun spec att chain spin start 01"
+  },
+  {
+    "id": 13643,
+    "name": "tg raeun spec att magic charge 01"
+  },
+  {
+    "id": 13644,
+    "name": "tg raeun spec att magic charge high layer 01"
+  },
+  {
+    "id": 13645,
+    "name": "tg raeun spec att magic impact 01"
+  },
+  {
+    "id": 13646,
+    "name": "tg raeun spec att magic start 01"
+  },
+  {
+    "id": 13647,
+    "name": "tg raeun spec att magic wind projectile 01"
+  },
+  {
+    "id": 13648,
+    "name": "tg raeun spec att magic wind projectile 02"
+  },
+  {
+    "id": 13649,
+    "name": "tg raeun spec att melee chain whoosh 01"
+  },
+  {
+    "id": 13650,
+    "name": "tg raeun spec att melee chain whoosh 02"
+  },
+  {
+    "id": 13651,
+    "name": "tg raeun spec att melee choke 01"
+  },
+  {
+    "id": 13652,
+    "name": "tg raeun spec att rotate 01"
+  },
+  {
+    "id": 13653,
+    "name": "tg raeun spec att rotate 02"
+  },
+  {
+    "id": 13654,
+    "name": "tg raeun spec att rotate 03"
+  },
+  {
+    "id": 13655,
+    "name": "tg raeun spec att rotate end 01"
+  },
+  {
+    "id": 13656,
+    "name": "tg raeun spec att spin 01"
+  },
+  {
+    "id": 13657,
+    "name": "tg raeun stake placement charge 02"
+  },
+  {
+    "id": 13658,
+    "name": "tg raeun teleport prep 01"
+  },
+  {
+    "id": 13659,
+    "name": "tg skeletons chain release 01"
+  },
+  {
+    "id": 13660,
+    "name": "tg skeletons chain trapped 01"
+  },
+  {
+    "id": 13661,
+    "name": "tg skeletons prison heal 01"
+  },
+  {
+    "id": 13662,
+    "name": "tf raeun vfx 8 chain spawn 01"
+  },
+  {
+    "id": 13663,
+    "name": "tf raeun vfx area chain spawn 01"
+  },
+  {
+    "id": 13664,
+    "name": "tf raeun vfx area chain spawn 02"
+  },
+  {
+    "id": 13665,
+    "name": "tf raeun vfx chain attack hit 01"
+  },
+  {
+    "id": 13666,
+    "name": "tf raeun vfx chain attack hitanim crackle 01"
+  },
+  {
+    "id": 13667,
+    "name": "tf raeun vfx chain attack hitanim white circle spawn 01"
+  },
+  {
+    "id": 13668,
+    "name": "tf raeun vfx chain attack hitanim wind 01"
+  },
+  {
+    "id": 13669,
+    "name": "tf raeun vfx player chain spawn 01"
+  },
+  {
+    "id": 13670,
+    "name": "tf raeun vfx prison chain despawn 01"
+  },
+  {
+    "id": 13671,
+    "name": "tf raeun vfx prison chain respawn 01"
+  },
+  {
+    "id": 13672,
+    "name": "tf raeun vfx prison chain spawn 01"
+  },
+  {
+    "id": 13673,
+    "name": "tf raeun vfx prison chain spawn whoosh 01"
+  },
+  {
+    "id": 13674,
+    "name": "tf raeun vfx prison chain spawn whoosh 02"
+  },
+  {
+    "id": 13675,
+    "name": "tf raeun vfx prison despawn 01"
+  },
+  {
+    "id": 13676,
+    "name": "tf skeleton prison lock 01"
+  },
+  {
+    "id": 13677,
+    "name": "tg snowfield ambience bed 01"
+  },
+  {
+    "id": 13678,
+    "name": "tg snowfield ambience bed 02"
+  },
+  {
+    "id": 13679,
+    "name": "tg snowfield ambience chime 01"
+  },
+  {
+    "id": 13680,
+    "name": "tg snowfield ambience chime 02"
+  },
+  {
+    "id": 13681,
+    "name": "tg snowfield ambience chime 03"
+  },
+  {
+    "id": 13682,
+    "name": "tg snowfield ambience chime 04"
   }
 ]

@@ -17776,7 +17776,7 @@
     "id": 4443
   },
   {
-    "name": "Hw26 tumbleweed",
+    "name": "Skeleton taxe travel01",
     "id": 4444
   },
   {
@@ -17790,5 +17790,129 @@
   {
     "name": "Thrown rock",
     "id": 4447
+  },
+  {
+    "name": "Wasp dart travel",
+    "id": 4448
+  },
+  {
+    "name": "Killer wasp dart travel",
+    "id": 4449
+  },
+  {
+    "name": "Wasp dart launch",
+    "id": 4450
+  },
+  {
+    "name": "Killer wasp dart launch",
+    "id": 4451
+  },
+  {
+    "name": "Rag2 teleport spotanim",
+    "id": 4452
+  },
+  {
+    "name": "Rag2 appear spotanim",
+    "id": 4453
+  },
+  {
+    "name": "Rag2 skeletal beast magic attack spotanim a",
+    "id": 4454
+  },
+  {
+    "name": "Rag2 skeletal beast magic attack spotanim b",
+    "id": 4455
+  },
+  {
+    "name": "Rag2 skeletal beast magic attack projanim a",
+    "id": 4456
+  },
+  {
+    "name": "Rag2 skeletal beast magic attack projanim b",
+    "id": 4457
+  },
+  {
+    "name": "Rag2 skeletal beast magic attack impact a",
+    "id": 4458
+  },
+  {
+    "name": "Rag2 right hand proj",
+    "id": 4459
+  },
+  {
+    "name": "Rag2 left hand proj",
+    "id": 4460
+  },
+  {
+    "name": "Rag2 tail proj",
+    "id": 4461
+  },
+  {
+    "name": "Skeleton taxe travel02",
+    "id": 4462
+  },
+  {
+    "name": "Skeleton taxe launch01",
+    "id": 4463
+  },
+  {
+    "name": "Skeleton taxe launch02",
+    "id": 4464
+  },
+  {
+    "name": "Skeleton bas arrow spotanim",
+    "id": 4465
+  },
+  {
+    "name": "Skeleton bas arrow projectile",
+    "id": 4466
+  },
+  {
+    "name": "Vfx raeun spawn",
+    "id": 4467
+  },
+  {
+    "name": "Vfx raeun special attack magic",
+    "id": 4468
+  },
+  {
+    "name": "Vfx raeun special attack magic chain hitanim 01",
+    "id": 4469
+  },
+  {
+    "name": "Vfx raeun chain attack hitanim 02",
+    "id": 4470
+  },
+  {
+    "name": "Vfx raeun chain attack hitanim 03",
+    "id": 4471
+  },
+  {
+    "name": "Vfx raeun soul prison spawn 01",
+    "id": 4472
+  },
+  {
+    "name": "Vfx raeun soul prison chain despawn 01",
+    "id": 4473
+  },
+  {
+    "name": "Vfx raeun soul prison chain respawn 01",
+    "id": 4474
+  },
+  {
+    "name": "Vfx raeun soul prison despawn 01",
+    "id": 4475
+  },
+  {
+    "name": "Vfx raeun soul prison chain idle 01",
+    "id": 4476
+  },
+  {
+    "name": "Vfx raeun soul prison death 01",
+    "id": 4477
+  },
+  {
+    "name": "Vfx raeun death wind",
+    "id": 4478
   }
 ]
