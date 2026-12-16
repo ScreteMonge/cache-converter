@@ -58237,7 +58237,7 @@
   },
   {
     "id": 14566,
-    "name": "Npc smork big cannon attack flash spotanim01"
+    "name": "Human zamorakspear ready female"
   },
   {
     "id": 14567,
@@ -61150,5 +61150,101 @@
   {
     "id": 15294,
     "name": "Npc rauen robe test"
+  },
+  {
+    "id": 15295,
+    "name": "Human zamorakspear turnonspot female"
+  },
+  {
+    "id": 15296,
+    "name": "Human zamorakspear walk f female"
+  },
+  {
+    "id": 15297,
+    "name": "Human zamorakspear walk b female"
+  },
+  {
+    "id": 15298,
+    "name": "Human zamorakspear walkright female"
+  },
+  {
+    "id": 15299,
+    "name": "Human zamorakspear walkleft female"
+  },
+  {
+    "id": 15300,
+    "name": "Human zamorakspear run female"
+  },
+  {
+    "id": 15301,
+    "name": "Human zamorakspear block female"
+  },
+  {
+    "id": 15302,
+    "name": "Human zamorakspear lunge female"
+  },
+  {
+    "id": 15303,
+    "name": "Human zamorakspear stab female"
+  },
+  {
+    "id": 15304,
+    "name": "Human zamorakspear slash female"
+  },
+  {
+    "id": 15305,
+    "name": "Toa sot cast b female"
+  },
+  {
+    "id": 15306,
+    "name": "Toa sot ready female"
+  },
+  {
+    "id": 15307,
+    "name": "Human toa shadow turnonspot female"
+  },
+  {
+    "id": 15308,
+    "name": "Human toa shadow walk f female"
+  },
+  {
+    "id": 15309,
+    "name": "Human toa shadow walk b female"
+  },
+  {
+    "id": 15310,
+    "name": "Human toa shadow walkright female"
+  },
+  {
+    "id": 15311,
+    "name": "Human toa shadow walkleft female"
+  },
+  {
+    "id": 15312,
+    "name": "Human toa shadow run female"
+  },
+  {
+    "id": 15313,
+    "name": "Human toa shadow turnonspot"
+  },
+  {
+    "id": 15314,
+    "name": "Human toa shadow walk f"
+  },
+  {
+    "id": 15315,
+    "name": "Human toa shadow walk b"
+  },
+  {
+    "id": 15316,
+    "name": "Human toa shadow walkright"
+  },
+  {
+    "id": 15317,
+    "name": "Human toa shadow walkleft"
+  },
+  {
+    "id": 15318,
+    "name": "Human toa shadow run"
   }
 ]
